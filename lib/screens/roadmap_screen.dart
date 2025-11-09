@@ -38,7 +38,6 @@ class RoadmapScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Header
             Container(
               padding: const EdgeInsets.all(32),
               decoration: BoxDecoration(
@@ -83,8 +82,6 @@ class RoadmapScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 40),
-
-            // Roadmap Timeline
             _buildRoadmapItem(
               context,
               step: 1,
@@ -140,8 +137,6 @@ class RoadmapScreen extends StatelessWidget {
               icon: Icons.rocket_launch,
             ),
             const SizedBox(height: 40),
-
-            // Tips Section
             Container(
               padding: const EdgeInsets.all(28),
               decoration: BoxDecoration(
@@ -218,7 +213,6 @@ class RoadmapScreen extends StatelessWidget {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Step Number
           Container(
             width: 60,
             height: 60,
@@ -247,7 +241,6 @@ class RoadmapScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 20),
-          // Content
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,

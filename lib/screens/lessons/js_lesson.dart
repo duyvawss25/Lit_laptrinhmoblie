@@ -25,7 +25,6 @@ class _JsLessonState extends State<JsLesson> with SingleTickerProviderStateMixin
   }
 
   final List<LessonModel> lessons = [
-    // CƠ BẢN
     LessonModel(
       title: 'JavaScript là gì?',
       level: 'Cơ bản',
@@ -213,8 +212,6 @@ numbers.___(4);
         hint: 'Method để thêm phần tử vào cuối mảng',
       ),
     ),
-
-    // TRUNG CẤP
     LessonModel(
       title: 'Functions',
       level: 'Trung cấp',
@@ -450,8 +447,6 @@ btn.___('click', () => {
         hint: 'Method để lắng nghe events',
       ),
     ),
-
-    // NÂNG CAO
     LessonModel(
       title: 'Async JavaScript',
       level: 'Nâng cao',
@@ -816,7 +811,6 @@ export * from './utils.js';
       ),
       body: Row(
         children: [
-          // Sidebar
           Container(
             width: 300,
             decoration: BoxDecoration(
@@ -957,12 +951,9 @@ export * from './utils.js';
               ],
             ),
           ),
-          
-          // Main content
           Expanded(
             child: Column(
               children: [
-                // Header
                 Container(
                   width: double.infinity,
                   padding: const EdgeInsets.all(28),
@@ -1043,8 +1034,6 @@ export * from './utils.js';
                     ],
                   ),
                 ),
-                
-                // Tabs
                 Container(
                   decoration: BoxDecoration(
                     color: const Color(0xFF1E2127),
@@ -1078,8 +1067,6 @@ export * from './utils.js';
                     ],
                   ),
                 ),
-                
-                // Content
                 Expanded(
                   child: TabBarView(
                     controller: _tabController,
@@ -1142,7 +1129,6 @@ export * from './utils.js';
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          // Question card
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -1200,8 +1186,6 @@ export * from './utils.js';
           ),
           
           const SizedBox(height: 28),
-          
-          // Code editor
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -1295,8 +1279,6 @@ export * from './utils.js';
           ),
           
           const SizedBox(height: 28),
-          
-          // Input section
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -1374,8 +1356,6 @@ export * from './utils.js';
                   ),
                 ),
                 const SizedBox(height: 16),
-                
-                // Hint button
                 TextButton.icon(
                   onPressed: () {
                     showDialog(
@@ -1436,8 +1416,6 @@ export * from './utils.js';
           ),
           
           const SizedBox(height: 28),
-          
-          // Check button
           Container(
             decoration: BoxDecoration(
               gradient: LinearGradient(
@@ -1494,8 +1472,6 @@ export * from './utils.js';
               ),
             ),
           ),
-          
-          // Result
           if (userAnswer.isNotEmpty)
             Container(
               margin: const EdgeInsets.only(top: 28),

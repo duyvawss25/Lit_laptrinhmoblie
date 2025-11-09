@@ -25,7 +25,6 @@ class _FlutterLessonState extends State<FlutterLesson> with SingleTickerProvider
   }
 
   final List<LessonModel> lessons = [
-    // CƠ BẢN
     LessonModel(
       title: 'Flutter là gì?',
       level: 'Cơ bản',
@@ -308,8 +307,6 @@ TextField(
         hint: 'Widget Material Design cơ bản nhất',
       ),
     ),
-
-    // TRUNG CẤP
     LessonModel(
       title: 'State Management',
       level: 'Trung cấp',
@@ -660,8 +657,6 @@ _focusNode.unfocus();
         hint: 'Widget wrap các form fields và quản lý validation',
       ),
     ),
-
-    // NÂNG CAO
     LessonModel(
       title: 'Animations',
       level: 'Nâng cao',
@@ -1119,7 +1114,6 @@ class _AnimatedCardState extends State<AnimatedCard> {
       ),
       body: Row(
         children: [
-          // Sidebar
           Container(
             width: 300,
             decoration: BoxDecoration(
@@ -1260,12 +1254,9 @@ class _AnimatedCardState extends State<AnimatedCard> {
               ],
             ),
           ),
-          
-          // Main content
           Expanded(
             child: Column(
               children: [
-                // Header
                 Container(
                   width: double.infinity,
                   padding: const EdgeInsets.all(28),
@@ -1346,8 +1337,6 @@ class _AnimatedCardState extends State<AnimatedCard> {
                     ],
                   ),
                 ),
-                
-                // Tabs
                 Container(
                   decoration: BoxDecoration(
                     color: const Color(0xFF1E2127),
@@ -1381,8 +1370,6 @@ class _AnimatedCardState extends State<AnimatedCard> {
                     ],
                   ),
                 ),
-                
-                // Content
                 Expanded(
                   child: TabBarView(
                     controller: _tabController,
@@ -1445,7 +1432,6 @@ class _AnimatedCardState extends State<AnimatedCard> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          // Question card
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -1503,8 +1489,6 @@ class _AnimatedCardState extends State<AnimatedCard> {
           ),
           
           const SizedBox(height: 28),
-          
-          // Code editor
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -1588,8 +1572,6 @@ class _AnimatedCardState extends State<AnimatedCard> {
           ),
           
           const SizedBox(height: 28),
-          
-          // Input section
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -1667,8 +1649,6 @@ class _AnimatedCardState extends State<AnimatedCard> {
                   ),
                 ),
                 const SizedBox(height: 16),
-                
-                // Hint button
                 TextButton.icon(
                   onPressed: () {
                     showDialog(
@@ -1729,8 +1709,6 @@ class _AnimatedCardState extends State<AnimatedCard> {
           ),
           
           const SizedBox(height: 28),
-          
-          // Check button
           Container(
             decoration: BoxDecoration(
               gradient: LinearGradient(
@@ -1786,8 +1764,6 @@ class _AnimatedCardState extends State<AnimatedCard> {
               ),
             ),
           ),
-          
-          // Result
           if (userAnswer.isNotEmpty)
             Container(
               margin: const EdgeInsets.only(top: 28),

@@ -86,7 +86,6 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
     return Scaffold(
       body: Stack(
         children: [
-          // Animated Background với nhiều layer
           AnimatedBuilder(
             animation: _backgroundController,
             builder: (context, child) {
@@ -112,8 +111,6 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
               );
             },
           ),
-
-          // Radial Gradients Layer
           AnimatedBuilder(
             animation: _backgroundController,
             builder: (context, child) {
@@ -155,8 +152,6 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
               );
             },
           ),
-
-          // Floating Particles với nhiều kích thước
           ...List.generate(50, (index) {
             final size = (index % 3 + 2).toDouble();
             final speed = 5 + (index % 5);
@@ -187,15 +182,10 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
               },
             );
           }),
-
-          // Main Content
           SafeArea(
             child: Column(
               children: [
-                // Top Navigation Bar
                 _buildNavigationBar(context),
-
-                // Scrollable Content
                 Expanded(
                   child: SingleChildScrollView(
                     physics: const BouncingScrollPhysics(),
@@ -246,7 +236,6 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
       ),
       child: Row(
         children: [
-          // Logo
           ShaderMask(
             shaderCallback: (bounds) => const LinearGradient(
               colors: [Color(0xFF667eea), Color(0xFF764ba2)],
@@ -262,8 +251,6 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
             ),
           ),
           const SizedBox(width: 40),
-          
-          // Navigation Links
           Expanded(
             child: SingleChildScrollView(
               scrollDirection: Axis.horizontal,
@@ -280,8 +267,6 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
           ),
           
           const SizedBox(width: 20),
-          
-          // Auth Buttons
           _buildNavButton('Đăng nhập', false),
           const SizedBox(width: 12),
           _buildNavButton('Đăng ký', true),
@@ -295,11 +280,9 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
       padding: const EdgeInsets.symmetric(horizontal: 12),
       child: TextButton(
         onPressed: () {
-          // Navigate based on text
           String route = '/';
           switch (text) {
             case 'Khóa học':
-              // Stay on home (courses are the skill cards)
               break;
             case 'Lộ trình':
               route = '/roadmap';
@@ -485,7 +468,6 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
             borderRadius: BorderRadius.circular(20),
             child: Stack(
               children: [
-                // Glow effect on hover
                 if (isHovered)
                   Positioned.fill(
                     child: Container(

@@ -26,7 +26,6 @@ class _CssLessonState extends State<CssLesson> with SingleTickerProviderStateMix
   }
 
   final List<LessonModel> lessons = [
-    // CƠ BẢN
     LessonModel(
       title: 'CSS là gì?',
       level: 'Cơ bản',
@@ -151,7 +150,6 @@ CSS hỗ trợ nhiều cách định dạng màu sắc:
       ),
     ),
 
-    // TRUNG CẤP
     LessonModel(
       title: 'Box Model',
       level: 'Trung cấp',
@@ -300,7 +298,6 @@ CSS Grid là hệ thống layout 2 chiều mạnh mẽ.
       ),
     ),
 
-    // NÂNG CAO
     LessonModel(
       title: 'Animations & Transitions',
       level: 'Nâng cao',
@@ -513,7 +510,6 @@ Selectors nâng cao giúp target chính xác các phần tử.
       ),
       body: Row(
         children: [
-          // Sidebar - Danh sách bài học
           Container(
             width: 280,
             color: const Color(0xFF1A1F3A),
@@ -609,12 +605,9 @@ Selectors nâng cao giúp target chính xác các phần tử.
               ],
             ),
           ),
-          
-          // Main content
           Expanded(
             child: Column(
               children: [
-                // Header bài học
                 Container(
                   width: double.infinity,
                   padding: const EdgeInsets.all(24),
@@ -682,8 +675,6 @@ Selectors nâng cao giúp target chính xác các phần tử.
                     ],
                   ),
                 ),
-                
-                // Tabs
                 Container(
                   color: const Color(0xFF1A1F3A),
                   child: TabBar(
@@ -761,7 +752,6 @@ Selectors nâng cao giúp target chính xác các phần tử.
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          // Câu hỏi
           Container(
             padding: const EdgeInsets.all(20),
             decoration: BoxDecoration(
@@ -799,8 +789,6 @@ Selectors nâng cao giúp target chính xác các phần tử.
           ),
           
           const SizedBox(height: 24),
-          
-          // Code editor
           Container(
             padding: const EdgeInsets.all(20),
             decoration: BoxDecoration(
@@ -863,8 +851,6 @@ Selectors nâng cao giúp target chính xác các phần tử.
           ),
           
           const SizedBox(height: 24),
-          
-          // Input field
           Container(
             padding: const EdgeInsets.all(20),
             decoration: BoxDecoration(
@@ -915,8 +901,6 @@ Selectors nâng cao giúp target chính xác các phần tử.
                   ),
                 ),
                 const SizedBox(height: 16),
-                
-                // Hint button
                 TextButton.icon(
                   onPressed: () {
                     showDialog(
@@ -966,8 +950,6 @@ Selectors nâng cao giúp target chính xác các phần tử.
           ),
           
           const SizedBox(height: 24),
-          
-          // Check button
           ElevatedButton(
             onPressed: userAnswer.isEmpty ? null : () {
               if (isCorrect) {
@@ -1000,8 +982,6 @@ Selectors nâng cao giúp target chính xác các phần tử.
               ],
             ),
           ),
-          
-          // Result indicator
           if (userAnswer.isNotEmpty)
             Container(
               margin: const EdgeInsets.only(top: 24),

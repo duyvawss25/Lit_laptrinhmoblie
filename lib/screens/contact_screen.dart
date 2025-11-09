@@ -101,7 +101,6 @@ class _ContactScreenState extends State<ContactScreen> {
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Left Side - Contact Info
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -150,8 +149,6 @@ class _ContactScreenState extends State<ContactScreen> {
                     ),
                   ),
                   const SizedBox(height: 32),
-
-                  // Contact Methods
                   _buildContactMethod(
                     icon: Icons.email,
                     color: const Color(0xFF027DFD),
@@ -173,8 +170,6 @@ class _ContactScreenState extends State<ContactScreen> {
                     value: 'Hà Nội, Việt Nam',
                   ),
                   const SizedBox(height: 32),
-
-                  // Social Media
                   Container(
                     padding: const EdgeInsets.all(24),
                     decoration: BoxDecoration(
@@ -225,8 +220,6 @@ class _ContactScreenState extends State<ContactScreen> {
               ),
             ),
             const SizedBox(width: 40),
-
-            // Right Side - Contact Form
             Expanded(
               child: Container(
                 padding: const EdgeInsets.all(32),
@@ -252,8 +245,6 @@ class _ContactScreenState extends State<ContactScreen> {
                         ),
                       ),
                       const SizedBox(height: 24),
-
-                      // Name Field
                       _buildFormField(
                         controller: _nameController,
                         label: 'Họ và tên',
@@ -266,8 +257,6 @@ class _ContactScreenState extends State<ContactScreen> {
                         },
                       ),
                       const SizedBox(height: 20),
-
-                      // Email Field
                       _buildFormField(
                         controller: _emailController,
                         label: 'Email',
@@ -284,8 +273,6 @@ class _ContactScreenState extends State<ContactScreen> {
                         },
                       ),
                       const SizedBox(height: 20),
-
-                      // Message Field
                       TextFormField(
                         controller: _messageController,
                         maxLines: 6,
@@ -343,8 +330,6 @@ class _ContactScreenState extends State<ContactScreen> {
                         },
                       ),
                       const SizedBox(height: 28),
-
-                      // Submit Button
                       Container(
                         width: double.infinity,
                         decoration: BoxDecoration(

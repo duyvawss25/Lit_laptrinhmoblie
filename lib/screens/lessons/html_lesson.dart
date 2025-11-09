@@ -25,7 +25,6 @@ class _HtmlLessonState extends State<HtmlLesson> with SingleTickerProviderStateM
   }
 
   final List<LessonModel> lessons = [
-    // CƠ BẢN
     LessonModel(
       title: 'HTML là gì?',
       level: 'Cơ bản',
@@ -501,7 +500,6 @@ Meta tags cung cấp thông tin về trang web cho trình duyệt và công cụ
       ),
       body: Row(
         children: [
-          // Sidebar
           Container(
             width: 300,
             decoration: BoxDecoration(
@@ -642,12 +640,9 @@ Meta tags cung cấp thông tin về trang web cho trình duyệt và công cụ
               ],
             ),
           ),
-          
-          // Main content
           Expanded(
             child: Column(
               children: [
-                // Header
                 Container(
                   width: double.infinity,
                   padding: const EdgeInsets.all(28),
@@ -728,8 +723,6 @@ Meta tags cung cấp thông tin về trang web cho trình duyệt và công cụ
                     ],
                   ),
                 ),
-                
-                // Tabs
                 Container(
                   decoration: BoxDecoration(
                     color: const Color(0xFF1E2127),
@@ -763,8 +756,6 @@ Meta tags cung cấp thông tin về trang web cho trình duyệt và công cụ
                     ],
                   ),
                 ),
-                
-                // Content
                 Expanded(
                   child: TabBarView(
                     controller: _tabController,
@@ -827,7 +818,6 @@ Meta tags cung cấp thông tin về trang web cho trình duyệt và công cụ
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          // Question card
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -885,8 +875,6 @@ Meta tags cung cấp thông tin về trang web cho trình duyệt và công cụ
           ),
           
           const SizedBox(height: 28),
-          
-          // Code editor
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -970,8 +958,6 @@ Meta tags cung cấp thông tin về trang web cho trình duyệt và công cụ
           ),
           
           const SizedBox(height: 28),
-          
-          // Input section
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -1049,8 +1035,6 @@ Meta tags cung cấp thông tin về trang web cho trình duyệt và công cụ
                   ),
                 ),
                 const SizedBox(height: 16),
-                
-                // Hint button
                 TextButton.icon(
                   onPressed: () {
                     showDialog(
@@ -1111,8 +1095,6 @@ Meta tags cung cấp thông tin về trang web cho trình duyệt và công cụ
           ),
           
           const SizedBox(height: 28),
-          
-          // Check button
           Container(
             decoration: BoxDecoration(
               gradient: LinearGradient(
@@ -1168,8 +1150,6 @@ Meta tags cung cấp thông tin về trang web cho trình duyệt và công cụ
               ),
             ),
           ),
-          
-          // Result
           if (userAnswer.isNotEmpty)
             Container(
               margin: const EdgeInsets.only(top: 28),

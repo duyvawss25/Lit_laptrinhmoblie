@@ -37,7 +37,6 @@ class AboutScreen extends StatelessWidget {
         padding: const EdgeInsets.all(28),
         child: Column(
           children: [
-            // Hero Section
             Container(
               padding: const EdgeInsets.all(40),
               decoration: BoxDecoration(
@@ -110,8 +109,6 @@ class AboutScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 40),
-
-            // Mission
             _buildInfoCard(
               icon: Icons.rocket_launch,
               color: const Color(0xFF00E676),
@@ -120,8 +117,6 @@ class AboutScreen extends StatelessWidget {
                   'Chúng tôi mong muốn mang đến cơ hội học lập trình chất lượng cao, hoàn toàn miễn phí cho mọi người. Giúp các bạn trẻ Việt Nam có thể tiếp cận công nghệ và phát triển sự nghiệp trong lĩnh vực IT.',
             ),
             const SizedBox(height: 20),
-
-            // Vision
             _buildInfoCard(
               icon: Icons.visibility,
               color: const Color(0xFF027DFD),
@@ -130,8 +125,6 @@ class AboutScreen extends StatelessWidget {
                   'Trở thành nền tảng học lập trình hàng đầu Việt Nam, nơi mọi người có thể tự tin theo đuổi ước mơ trở thành lập trình viên chuyên nghiệp.',
             ),
             const SizedBox(height: 20),
-
-            // Values
             _buildInfoCard(
               icon: Icons.favorite,
               color: const Color(0xFFFF5252),
@@ -140,8 +133,6 @@ class AboutScreen extends StatelessWidget {
                   '• Miễn phí 100%\n• Nội dung chất lượng cao\n• Cập nhật liên tục\n• Cộng đồng hỗ trợ tận tâm\n• Học tập thực chiến',
             ),
             const SizedBox(height: 40),
-
-            // Features
             Container(
               padding: const EdgeInsets.all(28),
               decoration: BoxDecoration(
@@ -192,8 +183,6 @@ class AboutScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 40),
-
-            // Stats
             Container(
               padding: const EdgeInsets.all(32),
               decoration: BoxDecoration(
@@ -232,8 +221,6 @@ class AboutScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 40),
-
-            // Contact CTA
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(32),

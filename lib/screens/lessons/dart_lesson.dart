@@ -25,7 +25,6 @@ class _DartLessonState extends State<DartLesson> with SingleTickerProviderStateM
   }
 
   final List<LessonModel> lessons = [
-    // CƠ BẢN
     LessonModel(
       title: 'Dart là gì?',
       level: 'Cơ bản',
@@ -179,8 +178,6 @@ fruits.___('orange');
     hint: 'Method để thêm phần tử vào cuối List',
   ),
 ),
-
-    // TRUNG CẤP
     LessonModel(
       title: 'Functions',
       level: 'Trung cấp',
@@ -434,8 +431,6 @@ class Circle extends Shape {
         hint: 'Từ khóa dùng cho kế thừa trong OOP',
       ),
     ),
-
-    // NÂNG CAO
     LessonModel(
       title: 'Async & Futures',
       level: 'Nâng cao',
@@ -894,12 +889,9 @@ int? length = name___.length;
               ],
             ),
           ),
-          
-          // Main content
           Expanded(
             child: Column(
               children: [
-                // Header
                 Container(
                   width: double.infinity,
                   padding: const EdgeInsets.all(28),
@@ -980,8 +972,6 @@ int? length = name___.length;
                     ],
                   ),
                 ),
-                
-                // Tabs
                 Container(
                   decoration: BoxDecoration(
                     color: const Color(0xFF1E2127),
@@ -1015,8 +1005,6 @@ int? length = name___.length;
                     ],
                   ),
                 ),
-                
-                // Content
                 Expanded(
                   child: TabBarView(
                     controller: _tabController,
@@ -1079,7 +1067,6 @@ int? length = name___.length;
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          // Question card
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -1137,8 +1124,6 @@ int? length = name___.length;
           ),
           
           const SizedBox(height: 28),
-          
-          // Code editor
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -1222,8 +1207,6 @@ int? length = name___.length;
           ),
           
           const SizedBox(height: 28),
-          
-          // Input section
           Container(
             padding: const EdgeInsets.all(24),
             decoration: BoxDecoration(
@@ -1301,8 +1284,6 @@ int? length = name___.length;
                   ),
                 ),
                 const SizedBox(height: 16),
-                
-                // Hint button
                 TextButton.icon(
                   onPressed: () {
                     showDialog(
@@ -1363,8 +1344,6 @@ int? length = name___.length;
           ),
           
           const SizedBox(height: 28),
-          
-          // Check button
           Container(
             decoration: BoxDecoration(
               gradient: LinearGradient(
@@ -1420,8 +1399,6 @@ int? length = name___.length;
               ),
             ),
           ),
-          
-          // Result
           if (userAnswer.isNotEmpty)
             Container(
               margin: const EdgeInsets.only(top: 28),
